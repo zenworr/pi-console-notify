@@ -1,6 +1,6 @@
 {
   "name": "pi-console-notify",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Route console messages through Pi's notification UI.",
   "type": "module",
   "license": "MIT",
